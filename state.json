@@ -2,12 +2,11 @@
  "ultimo_envio": "2026-11-30",
  "ultimo_modo": "ia",
  "flashes": {
-  "2026-11-27": [
-   13,
-   18
+  "2026-12-01": [
+   13
   ]
  },
- "aviso_salud": "2026-11-30",
+ "aviso_salud": "2026-12-01",
  "actualizaciones": {
   "2026-11-30": [
    10,
@@ -15,12 +14,12 @@
   ]
  },
  "ipsa_cierre": {
-  "fecha": "2026-11-24",
-  "price": 10300.0,
+  "fecha": "2026-12-01",
+  "price": 10900.0,
   "chg": null,
   "fuente": "Diario Financiero",
-  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBaRUkyeU5waG5OV29CTmt3QV83YktxT2M4SWhDR2tMaXRxV0tmMklMNm5HSjkza0cyLUdEVC1NVVk3UGNIc0JOSVFfRlppcXU5T0RlWlNldmdJeF9UaGpMd3g0blpIZUpk?oc=5",
-  "texto": "Bolsa chilena cae fuerte y el IPSA pierde los 10.300 puntos mientras la aversi\u00f3n al riesgo vuelve a apoderarse de los mercados burs\u00e1tiles"
+  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9WNjdwYjdwc3h6UHdrUG1rY3VWaC1lVEFMOHVBQUxRd093c1pHaWZYZ3N3UF8zakN0Mm8taTVzUGt4djAyNmxSdFVieGVJdzVwTEVMcDc1RncxSEpJazBXejVud0oweTZM?oc=5",
+  "texto": "IPSA supera los 10.900 puntos en positivo entorno burs\u00e1til global y se sobrepone a la contracci\u00f3n del Imacec en octubre"
  },
  "foto_informe": {
   "fecha": "2026-11-30",
@@ -39,5 +38,5 @@
   "price": 1034.7,
   "hora": "20:23"
  },
- "aviso_faltante": "2026-09-08"
+ "aviso_faltante": "2026-12-01"
 }
