@@ -1,5 +1,5 @@
 {
- "ultimo_envio": "2026-11-30",
+ "ultimo_envio": "2026-12-02",
  "ultimo_modo": "ia",
  "flashes": {
   "2026-12-01": [
@@ -7,11 +7,10 @@
    18
   ]
  },
- "aviso_salud": "2026-12-01",
+ "aviso_salud": "2026-12-02",
  "actualizaciones": {
-  "2026-11-30": [
-   10,
-   19
+  "2026-12-02": [
+   10
   ]
  },
  "ipsa_cierre": {
@@ -23,16 +22,17 @@
   "texto": "IPSA supera los 10.900 puntos en positivo entorno burs\u00e1til global y se sobrepone a la contracci\u00f3n del Imacec en octubre"
  },
  "foto_informe": {
-  "fecha": "2026-11-30",
-  "hora": "07:02",
-  "usdclp": 1029.6,
-  "cobre": 5.577,
-  "brent": 91.98,
-  "oro": 3684.0,
-  "spx": 7297.49,
-  "btc": 59196.26,
-  "vix": 23.4,
-  "us10y": 4.936
+  "fecha": "2026-12-02",
+  "hora": "10:52",
+  "usdclp": 1023.98,
+  "cobre": 5.669,
+  "brent": 92.73,
+  "oro": 3692.7,
+  "spx": 7404.2,
+  "btc": 59787.57,
+  "vix": 19.12,
+  "us10y": 5.058,
+  "ipsa": 10864.835008860577
  },
  "dolar_cierre": {
   "fecha": "2026-12-01",
