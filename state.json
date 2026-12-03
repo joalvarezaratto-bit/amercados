@@ -2,11 +2,11 @@
  "ultimo_envio": "2026-12-02",
  "ultimo_modo": "ia",
  "flashes": {
-  "2026-12-02": [
+  "2026-12-03": [
    13
   ]
  },
- "aviso_salud": "2026-12-02",
+ "aviso_salud": "2026-12-03",
  "actualizaciones": {
   "2026-12-02": [
    10,
@@ -40,5 +40,5 @@
   "price": 1020.75,
   "hora": "16:01"
  },
- "aviso_faltante": "2026-12-01"
+ "aviso_faltante": "2026-12-03"
 }
