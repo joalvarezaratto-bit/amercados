@@ -10,7 +10,8 @@
  "aviso_salud": "2026-12-04",
  "actualizaciones": {
   "2026-12-04": [
-   10
+   10,
+   16
   ]
  },
  "ipsa_cierre": {
@@ -34,9 +35,9 @@
   "us10y": 5.0759997
  },
  "dolar_cierre": {
-  "fecha": "2026-12-03",
-  "price": 1029.47,
-  "hora": "18:04"
+  "fecha": "2026-12-04",
+  "price": 1033.28,
+  "hora": "16:03"
  },
  "aviso_faltante": "2026-12-03"
 }
