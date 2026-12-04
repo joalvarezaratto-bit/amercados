@@ -2,8 +2,7 @@
  "ultimo_envio": "2026-12-04",
  "ultimo_modo": "reglas",
  "flashes": {
-  "2026-12-03": [
-   13,
+  "2026-12-04": [
    18
   ]
  },
@@ -36,8 +35,8 @@
  },
  "dolar_cierre": {
   "fecha": "2026-12-04",
-  "price": 1033.28,
-  "hora": "16:03"
+  "price": 1032.1,
+  "hora": "18:04"
  },
  "aviso_faltante": "2026-12-03"
 }
