@@ -10,7 +10,8 @@
  "actualizaciones": {
   "2026-12-04": [
    10,
-   16
+   16,
+   19
   ]
  },
  "ipsa_cierre": {
@@ -36,7 +37,7 @@
  "dolar_cierre": {
   "fecha": "2026-12-04",
   "price": 1032.1,
-  "hora": "18:04"
+  "hora": "19:04"
  },
  "aviso_faltante": "2026-12-03"
 }
