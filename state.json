@@ -3,7 +3,8 @@
  "ultimo_modo": "reglas",
  "flashes": {
   "2026-12-16": [
-   13
+   13,
+   18
   ]
  },
  "aviso_salud": "2026-12-16",
@@ -14,12 +15,12 @@
   ]
  },
  "ipsa_cierre": {
-  "fecha": "2026-12-01",
-  "price": 10900.0,
+  "fecha": "2026-12-16",
+  "price": 10700.0,
   "chg": null,
   "fuente": "Diario Financiero",
-  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9WNjdwYjdwc3h6UHdrUG1rY3VWaC1lVEFMOHVBQUxRd093c1pHaWZYZ3N3UF8zakN0Mm8taTVzUGt4djAyNmxSdFVieGVJdzVwTEVMcDc1RncxSEpJazBXejVud0oweTZM?oc=5",
-  "texto": "IPSA supera los 10.900 puntos en positivo entorno burs\u00e1til global y se sobrepone a la contracci\u00f3n del Imacec en octubre"
+  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE90bFE1cDd0QTN4dGdMZTU1SWltazUzZFd5TWlHNFI0VkF3VTNBTFZ6VGdnVVpFYTJXTDdRUDNfUjh5SlBHYU91Zk5ZYmJETFhzMVJ4b0xNTTRwejRnZUlLcXFuRE1QdkpI?oc=5",
+  "texto": "IPSA pierde los 10.700 puntos y muestra el peor desempe\u00f1o de la regi\u00f3n tras el aumento de tasas del Banco Central"
  },
  "foto_informe": {
   "fecha": "2026-12-16",
@@ -35,8 +36,8 @@
  },
  "dolar_cierre": {
   "fecha": "2026-12-16",
-  "price": 1015.18,
-  "hora": "16:04"
+  "price": 1015.33,
+  "hora": "18:00"
  },
  "aviso_faltante": "2026-12-07"
 }
