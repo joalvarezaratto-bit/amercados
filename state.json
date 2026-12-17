@@ -3,7 +3,8 @@
  "ultimo_modo": "reglas",
  "flashes": {
   "2026-12-17": [
-   13
+   13,
+   18
   ]
  },
  "aviso_salud": "2026-12-17",
@@ -37,8 +38,8 @@
  },
  "dolar_cierre": {
   "fecha": "2026-12-17",
-  "price": 1012.4,
-  "hora": "16:04"
+  "price": 1012.68,
+  "hora": "18:00"
  },
  "aviso_faltante": "2026-12-07"
 }
