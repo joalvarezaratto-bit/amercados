@@ -1,5 +1,5 @@
 {
- "ultimo_envio": "2026-12-18",
+ "ultimo_envio": "2026-12-21",
  "ultimo_modo": "reglas",
  "flashes": {
   "2026-12-18": [
@@ -25,17 +25,16 @@
   "texto": "IPSA pierde los 10.700 puntos y muestra el peor desempe\u00f1o de la regi\u00f3n tras el aumento de tasas del Banco Central"
  },
  "foto_informe": {
-  "fecha": "2026-12-18",
-  "hora": "07:00",
-  "usdclp": 1012.68,
-  "cobre": 5.436,
-  "brent": 86.85,
-  "oro": 3666.0,
-  "spx": 7196.6,
-  "btc": 44360.96,
-  "vix": 20.8,
-  "us10y": 4.971,
-  "ipsa": 10717.783207392367
+  "fecha": "2026-12-21",
+  "hora": "07:02",
+  "usdclp": 1009.05,
+  "cobre": 5.498,
+  "brent": 87.46,
+  "oro": 3666.9,
+  "spx": 7301.33,
+  "btc": 45290.09,
+  "vix": 17.76,
+  "us10y": 4.979
  },
  "dolar_cierre": {
   "fecha": "2026-12-18",
