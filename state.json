@@ -11,7 +11,8 @@
  "actualizaciones": {
   "2026-12-22": [
    13,
-   16
+   16,
+   19
   ]
  },
  "ipsa_cierre": {
@@ -37,7 +38,7 @@
  "dolar_cierre": {
   "fecha": "2026-12-22",
   "price": 1016.6,
-  "hora": "18:00"
+  "hora": "19:01"
  },
  "aviso_faltante": "2026-12-07"
 }
