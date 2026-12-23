@@ -2,24 +2,24 @@
  "ultimo_envio": "2026-12-23",
  "ultimo_modo": "reglas",
  "flashes": {
-  "2026-12-22": [
-   13,
-   18
+  "2026-12-23": [
+   13
   ]
  },
- "aviso_salud": "2026-12-22",
+ "aviso_salud": "2026-12-23",
  "actualizaciones": {
   "2026-12-23": [
-   10
+   10,
+   13
   ]
  },
  "ipsa_cierre": {
-  "fecha": "2026-12-16",
-  "price": 10700.0,
+  "fecha": "2026-12-23",
+  "price": 10600.0,
   "chg": null,
   "fuente": "Diario Financiero",
-  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE90bFE1cDd0QTN4dGdMZTU1SWltazUzZFd5TWlHNFI0VkF3VTNBTFZ6VGdnVVpFYTJXTDdRUDNfUjh5SlBHYU91Zk5ZYmJETFhzMVJ4b0xNTTRwejRnZUlLcXFuRE1QdkpI?oc=5",
-  "texto": "IPSA pierde los 10.700 puntos y muestra el peor desempe\u00f1o de la regi\u00f3n tras el aumento de tasas del Banco Central"
+  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBfODd6cVFhOWxuREJRWDM4X28wVVdFRWtQTWdycnFLeGU2MEZXSENjSlRHR193YnpPVWxKSVY4d1NzeFJLU0dSZ3l5ZEZINkRneVRqX0lxR2Jla1BvZmJMQ1JBdHR2MHlV?oc=5",
+  "texto": "IPSA sube a niveles de 10.600 puntos mientras la acci\u00f3n de Latam se beneficia de los menores precios del petr\u00f3leo"
  },
  "foto_informe": {
   "fecha": "2026-12-23",
