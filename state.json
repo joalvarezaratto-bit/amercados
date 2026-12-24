@@ -10,7 +10,8 @@
  "actualizaciones": {
   "2026-12-24": [
    10,
-   13
+   13,
+   16
   ]
  },
  "ipsa_cierre": {
@@ -35,9 +36,9 @@
   "ipsa": 10600.0
  },
  "dolar_cierre": {
-  "fecha": "2026-12-23",
-  "price": 1013.6,
-  "hora": "19:00"
+  "fecha": "2026-12-24",
+  "price": 1012.96,
+  "hora": "16:01"
  },
  "aviso_faltante": "2026-12-07"
 }
