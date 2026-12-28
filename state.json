@@ -2,12 +2,11 @@
  "ultimo_envio": "2026-12-28",
  "ultimo_modo": "reglas",
  "flashes": {
-  "2026-12-24": [
-   13,
+  "2026-12-28": [
    18
   ]
  },
- "aviso_salud": "2026-12-24",
+ "aviso_salud": "2026-12-28",
  "actualizaciones": {
   "2026-12-28": [
    16
@@ -36,8 +35,8 @@
  },
  "dolar_cierre": {
   "fecha": "2026-12-28",
-  "price": 1016.83,
-  "hora": "16:00"
+  "price": 1016.65,
+  "hora": "18:00"
  },
  "aviso_faltante": "2026-12-07"
 }
