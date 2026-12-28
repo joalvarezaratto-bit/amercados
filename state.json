@@ -9,7 +9,8 @@
  "aviso_salud": "2026-12-28",
  "actualizaciones": {
   "2026-12-28": [
-   16
+   16,
+   19
   ]
  },
  "ipsa_cierre": {
@@ -35,8 +36,8 @@
  },
  "dolar_cierre": {
   "fecha": "2026-12-28",
-  "price": 1016.65,
-  "hora": "18:00"
+  "price": 1016.52,
+  "hora": "19:01"
  },
  "aviso_faltante": "2026-12-07"
 }
