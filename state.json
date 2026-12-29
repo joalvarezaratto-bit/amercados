@@ -1,5 +1,5 @@
 {
- "ultimo_envio": "2026-12-28",
+ "ultimo_envio": "2026-12-29",
  "ultimo_modo": "reglas",
  "flashes": {
   "2026-12-28": [
@@ -22,17 +22,16 @@
   "texto": "IPSA sube a niveles de 10.600 puntos mientras la acci\u00f3n de Latam se beneficia de los menores precios del petr\u00f3leo"
  },
  "foto_informe": {
-  "fecha": "2026-12-28",
-  "hora": "07:04",
-  "usdclp": 1012.93,
-  "cobre": 5.476,
-  "brent": 88.62,
-  "oro": 3617.5,
-  "spx": 7430.93,
-  "btc": 48258.96,
-  "vix": 17.17,
-  "us10y": 5.028,
-  "ipsa": 10609.80395172041
+  "fecha": "2026-12-29",
+  "hora": "09:31",
+  "usdclp": 1021.13,
+  "cobre": 5.479,
+  "brent": 88.12,
+  "oro": 3602.8,
+  "spx": 7418.97,
+  "btc": 48350.43,
+  "vix": 16.0,
+  "us10y": 5.036
  },
  "dolar_cierre": {
   "fecha": "2026-12-28",
