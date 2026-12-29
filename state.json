@@ -3,7 +3,8 @@
  "ultimo_modo": "reglas",
  "flashes": {
   "2026-12-29": [
-   13
+   13,
+   18
   ]
  },
  "aviso_salud": "2026-12-28",
@@ -34,9 +35,9 @@
   "us10y": 5.036
  },
  "dolar_cierre": {
-  "fecha": "2026-12-28",
-  "price": 1016.52,
-  "hora": "19:01"
+  "fecha": "2026-12-29",
+  "price": 1025.55,
+  "hora": "18:12"
  },
  "aviso_faltante": "2026-12-07"
 }
